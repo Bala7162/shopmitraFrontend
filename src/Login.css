@@ -1,0 +1,110 @@
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ 
+}
+
+.login-card {
+  background: white;
+  padding: 30px;
+  width: 300px;
+  border-radius: 10px;
+  text-align: center;
+;
+}
+
+.blue {
+  color: orange;
+}
+
+.orange {
+  color: blue;
+ margin-right: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.login-btn {
+    width: 100%;
+  margin-top: 5px;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg,orange);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.login-btn:hover {
+     transform: translateY(-2px);
+  box-shadow: 0 8px 18px orange;
+}
+
+.register-link {
+  text-align: center;  
+  margin-top: 20px;   
+  display: block;
+}
+.register-link a {
+  color: orange;
+  text-decoration: none;
+  font-weight: bold;
+}
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+.page-bg-text {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+ 
+   font-size: 300px;
+   letter-spacing: 5px;
+  font-weight: bold;
+  white-space: nowrap; 
+
+  background: linear-gradient(to right, #007bff, #ff8800);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  opacity: 0.05;
+  z-index: 0;
+  pointer-events: none;
+ 
+}
+
+input {
+    border-radius: 5px;
+}
+.login-link {
+  margin-top: 25px;  
+  text-align: center;
+  display: block;
+}
+
+.login-link a {
+  color: orange;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+.login-link {
+  text-align: center;   
+  margin-top: 10px;     
+  display: block;
+}

@@ -1,0 +1,43 @@
+.cart-page {
+  padding: 20px;
+  background: #f1f3f6;
+  min-height: 100vh;
+}
+
+.cart-card {
+  display: flex;
+  gap: 20px;
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+}
+
+.cart-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.qty-box {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.qty-box button {
+  width: 30px;
+  height: 30px;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.grand-total {
+  margin-top: 20px;
+}

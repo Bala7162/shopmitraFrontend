@@ -1,0 +1,106 @@
+/* ===== MAIN PAGE ===== */
+.profile-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px;
+  background: #f5f6fa;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== TITLE ===== */
+.profile-page h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+/* ===== PROFILE CARD ===== */
+.profile-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  max-width: 500px;
+  margin-bottom: 30px;
+}
+
+.profile-card p {
+  font-size: 18px;
+  margin: 12px 0;
+  color: #333;
+}
+
+.profile-card b {
+  color: #111;
+}
+
+/* ===== BUTTON SECTION ===== */
+.profile-actions {
+  display: flex;
+  gap: 15px;
+}
+
+/* ===== BUTTON STYLE ===== */
+.profile-actions button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  background: #ff6b00;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.profile-actions button:hover {
+  background: #e85f00;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* CLICK EFFECT */
+.profile-actions button:active {
+  transform: scale(0.98);
+}
+
+/* ===== MOBILE RESPONSIVE ===== */
+@media (max-width: 600px) {
+
+  .profile-page {
+    padding: 20px;
+  }
+
+  .profile-card {
+    width: 100%;
+  }
+
+  .profile-actions {
+    flex-direction: column;
+  }
+
+  .profile-actions button {
+    width: 100%;
+  }
+}
+.page-bg-text {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+ 
+   font-size: 300px;
+   letter-spacing: 5px;
+  font-weight: bold;
+  white-space: nowrap; 
+
+  background: linear-gradient(to right, #007bff, #ff8800);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  opacity: 0.05;
+  z-index: 0;
+  pointer-events: none;
+ 
+}
